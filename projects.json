@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Hydroponic Grow Chamber",
+    "desc": "Designed and developed a compact, soil-free indoor farming system with automated control of temperature, moisture, and water levels. Utilized Arduino and sensors to enable efficient, high-yield, and pesticide-free cultivation in space-constrained environments."
+  },
+  {
+    "title": "Automated Drainage Clog Remover",
+    "desc": "Designed and developed an automated system to detect and remove solid waste from drainage channels, addressing issues such as waterlogging and environmental pollution. Implemented sensor-based detection and mechanical components to enable continuous water flow with minimal human intervention. The system enhances sanitation, reduces health risks, and supports efficient and sustainable urban drainage management."
+  },
+  {
+    "title": "WellQueue – Smart Queue Management System",
+    "desc": "WellQueue is a web-based system that helps manage queues efficiently and reduce waiting time. It allows online queue joining with real-time updates and features like emergency priority access, offline token generation, and user notifications.The system is developed using HTML, CSS, JavaScript, and database technologies, providing a simple, fast, and user-friendly experience."
+  },
+  {
+    "title": "Sarthi – AI Based Guidance System",
+    "desc": "Developed an AI-powered application to bridge the gap between ancient scriptures and modern-day understanding. Implemented persona-based interactions (e.g., Krishna, Arjuna) to deliver contextual, narrative-driven guidance tailored to user intent. The system enhances accessibility of complex philosophical concepts by providing personalized, relatable, and actionable insights for real-life decision-making."
+  }
+]
